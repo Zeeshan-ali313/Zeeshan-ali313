@@ -19,3 +19,15 @@ A research-oriented project combining RGB camera-based object detection and infr
 
 ### GitHub
 Explore my repositories to see my projects and technical work.
+
+
+### Research & Publications
+
+**AI-Driven Data-Centric Computing for Large-Scale Scientific Research: Automated Data Quality Assessment, Feature Discovery, Knowledge Extraction, and Reproducible Machine Learning Pipelines**
+
+- **Role:** Co-author (Third Author)
+- **Journal:** Annual Methodological Archive Research Review (AMARR)
+- **Volume:** 4, Issue 3 (March 2026)
+- **Published:** 30 March 2026
+- **Affiliation:** Mirpur University of Science and Technology (MUST), Azad Jammu and Kashmir, Pakistan
+- **Article:** [Read Publication](https://www.amresearchjournal.com/index.php/Journal/article/view/2561)
